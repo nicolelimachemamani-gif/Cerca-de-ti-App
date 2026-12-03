@@ -1,0 +1,8 @@
+<resources>
+    <style name="Tema.CercaDeTi" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1F3A2E</item>
+        <item name="android:navigationBarColor">#FFFDF8</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+    <color name="fondo">#F7F3EA</color>
+</resources>

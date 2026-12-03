@@ -1,0 +1,6 @@
+# Copia web empaquetada en assets para modo offline
+CercaDeTi/app/src/main/assets/index.html linguist-vendored
+
+# Scripts generados por Gradle Wrapper
+CercaDeTi/gradlew linguist-generated
+CercaDeTi/gradlew.bat linguist-generated

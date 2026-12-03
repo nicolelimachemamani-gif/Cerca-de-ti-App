@@ -1,0 +1,14 @@
+CERCA DE TI - App Android (APK)
+
+1. Instala Android Studio (el instalador está en tu carpeta Descargas).
+2. Descomprime esta carpeta en un lugar sin espacios raros, por ejemplo C:\Proyectos\CercaDeTi
+3. En Android Studio: File > Open > elige la carpeta CercaDeTi > OK.
+   La primera vez descarga Gradle y las herramientas (5 a 15 minutos, necesita internet).
+   Si pregunta "Trust project", elige Trust.
+4. Cuando termine de sincronizar: menú Build > Build App Bundle(s) / APK(s) > Build APK(s).
+5. Aparece un aviso abajo a la derecha: clic en "locate". El archivo es:
+   app\build\outputs\apk\debug\app-debug.apk
+6. Pasa ese APK al celular (WhatsApp, cable o Drive), ábrelo y permite
+   "instalar apps de origen desconocido". Listo: aparece "Cerca de Ti" en el menú.
+
+Para cambiar la interfaz: edita app\src\main\assets\index.html y vuelve a hacer Build APK.
